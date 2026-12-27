@@ -1,0 +1,13 @@
+{
+  "repo": "MPayne3iOS",
+  "revision": "4d79a3d264b37e61618fc986beeba74a3513be21",
+  "title": "Max Payne 3",
+  "disc": "1",
+  "media": "1DFE6863",
+  "files": [
+    {
+      "path": "default.xex",
+      "sha256": "95e5fba57aa7024016c7e9f56156be9997bf81a1c6f04cdca8c576cce7a55a50"
+    }
+  ]
+}
